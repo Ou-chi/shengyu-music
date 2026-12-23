@@ -1,0 +1,50 @@
+{
+  "issue": "VOL. 01",
+  "kicker": "本周精选",
+  "title": "晚风与海岸",
+  "description": "把音量调到刚好，让傍晚的风带你靠岸。",
+  "updatedAt": "2026-12-22T13:00:00+08:00",
+  "coverUrl": "https://ts4.tc.mm.bing.net/th/id/OIP-C.JIWj1Ff1-vwPj12a7XXHsAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+  "songs": [
+    {
+      "id": "s01",
+      "title": "红豆",
+      "artist": "王菲",
+      "album": "唱游",
+      "coverUrl": "https://tse2-mm.cn.bing.net/th/id/OIP-C.9uaDbi9d78qFxshBvvZNywHaHh?w=182&h=184&c=7&r=0&o=7&dpr=1.7&pid=1.7&rm=3",
+      "audioUrl": "https://Ou-chi.github.io/shengyu-music/audio/song01.mp3"
+    },
+    {
+      "id": "s02",
+      "title": "传奇",
+      "artist": "王菲",
+      "album": "传奇",
+      "coverUrl": "https://ts1.tc.mm.bing.net/th/id/R-C.dbaff824b52a97237cfc0c68b15b677a?rik=dr%2fSE%2fN2Q3%2bsLw&riu=http%3a%2f%2fimg1.kwcdn.kuwo.cn%2fstar%2falbumcover%2f120%2fs4s68%2f79%2f4112176592.jpg&ehk=bsbZ8s%2fcbbik9XZ614MAQcAsReCaV%2f3GIklGQDH8xr8%3d&risl=&pid=ImgRaw&r=0",
+      "audioUrl": "https://Ou-chi.github.io/shengyu-music/audio/song02.mp3"
+    },
+    {
+      "id": "s03",
+      "title": "暧昧",
+      "artist": "王菲",
+      "album": "Di-Dar",
+      "coverUrl": "https://ts1.tc.mm.bing.net/th/id/OIP-C.6-rXjxLNeh8Hl_vKEMfdgwHaGb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "audioUrl": "https://Ou-chi.github.io/shengyu-music/audio/song03.mp3"
+    },
+    {
+      "id": "s04",
+      "title": "葡萄成熟时",
+      "artist": "陈奕迅",
+      "album": "U-87",
+      "coverUrl": "https://ts1.tc.mm.bing.net/th/id/R-C.500877ff2ff758d22ad0d0103d80d7b0?rik=WdR2xOr3LQ1RCQ&riu=http%3a%2f%2fimage2.sina.com.cn%2fent%2fy%2fd%2f2005-06-16%2fU996P28T3D753972F329DT20050616175530.jpg&ehk=KAje49unr%2fRT4Y1n8rhrygv%2bRKcyFRatu0Vjnpj7v24%3d&risl=&pid=ImgRaw&r=0",
+      "audioUrl": "https://Ou-chi.github.io/shengyu-music/audio/song04.mp3"
+    },
+    {
+      "id": "s05",
+      "title": "爱与痛的边缘",
+      "artist": "王菲",
+      "album": "讨好自己",
+      "coverUrl": "https://ts4.tc.mm.bing.net/th/id/OIP-C.epC2rOAjthyjMymvcHOb-QHaHh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "audioUrl": "https://Ou-chi.github.io/shengyu-music/audio/song05.mp3"
+    },
+  ]
+}
